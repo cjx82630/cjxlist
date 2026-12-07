@@ -1,7 +1,7 @@
 [Adblock Plus 2.0]
-! Version: 202612051107
+! Version: 202612072109
 ! Title: CJX's Annoyance List
-! Last modified: 2026/12/05 11:07 +0800
+! Last modified: 2026/12/07 21:09 +0800
 ! Expires: 4 days (update frequency)
 ! Homepage: https://github.com/cjx82630/cjxlist
 !
@@ -500,6 +500,7 @@
 ||eastmoney.com/trade/fundfavortonglan.
 ||bon.qq.com/bon
 !------------------------Specific element hiding rules------------------------!
+csdn.net##.simple-ad-slot
 news.qq.com##.swiper[aria-label="趣玩卡片切换"]
 55188.com###recommended-by-admin
 eastmoney.com##p > a[href*="acttg.eastmoney.com"]
